@@ -1,0 +1,14 @@
+if (-not (Test-Path "backend\requirements.txt")) {
+@"
+fastapi
+uvicorn[standard]
+insightface
+onnxruntime
+opencv-python-headless
+numpy
+cryptography
+openpyxl
+python-dotenv
+pydantic
+"@ | Out-File -FilePath "backend\requirements.txt" -Encoding utf8
+}
