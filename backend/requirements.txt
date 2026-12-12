@@ -1,4 +1,3 @@
-if (-not (Test-Path "backend\requirements.txt")) {
 @"
 fastapi
 uvicorn[standard]
@@ -10,5 +9,5 @@ cryptography
 openpyxl
 python-dotenv
 pydantic
-"@ | Out-File -FilePath "backend\requirements.txt" -Encoding utf8
-}
+"@ | Set-Content -Path "backend\requirements.txt" -Encoding utf8
+Get-Content "backend\requirements.txt"
